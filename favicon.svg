@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="320" height="320">
+  <defs>
+    <pattern id="pixel" width="1" height="1" patternUnits="userSpaceOnUse">
+      <rect width="0.9" height="0.9" fill="currentColor" />
+    </pattern>
+  </defs>
+  
+  <!-- 白色背景 -->
+  <rect width="32" height="32" fill="#ffffff" />
+  
+  <!-- 黑色填充 -->
+  <g fill="#1a1a2e">
+    <rect x="6" y="8" width="20" height="16" />
+  </g>
+  
+  <!-- 金色主体 -->
+  <g fill="#ffd700">
+    <rect x="8" y="8" width="16" height="14" />
+    <rect x="10" y="22" width="12" height="2" />
+  </g>
+  
+  <!-- 红色边框 -->
+  <g fill="#cc0000">
+    <rect x="4" y="8" width="2" height="16" />
+    <rect x="26" y="8" width="2" height="16" />
+    <rect x="6" y="6" width="20" height="2" />
+    <rect x="6" y="24" width="20" height="2" />
+    <rect x="8" y="4" width="16" height="2" />
+  </g>
+  
+  <!-- 黄色装饰 -->
+  <g fill="#ffff00">
+    <rect x="8" y="12" width="16" height="2" />
+    <rect x="8" y="14" width="2" height="4" />
+    <rect x="22" y="14" width="2" height="4" />
+    <rect x="8" y="18" width="16" height="2" />
+  </g>
+  
+  <!-- 黑色眼睛 -->
+  <g fill="#333333">
+    <rect x="10" y="14" width="5" height="4" />
+    <rect x="17" y="14" width="5" height="4" />
+  </g>
+  
+  <!-- 红色装饰 -->
+  <g fill="#ff4444">
+    <rect x="14" y="6" width="4" height="2" />
+  </g>
+  
+  <!-- 高光效果 -->
+  <g fill="#ffffff" opacity="0.5">
+    <rect x="10" y="10" width="2" height="1" />
+    <rect x="20" y="10" width="2" height="1" />
+  </g>
+</svg>
